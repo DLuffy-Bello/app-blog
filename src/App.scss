@@ -1,0 +1,11 @@
+.app-container {
+    @apply flex flex-col h-screen;
+
+    &__main-content {
+        @apply flex h-screen md:flex-row flex-col;
+    }
+
+    &__section {
+        @apply flex w-full bg-white justify-center items-start md:px-[3.75rem] md:pt-[3.75rem] md:mb-[3.75rem] p-5 mb-32 overflow-auto;
+    }
+}

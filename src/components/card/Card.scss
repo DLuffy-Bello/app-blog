@@ -1,0 +1,29 @@
+.card-post {
+    @apply bg-yellow-primary w-full;
+    box-shadow: 0 .25rem 1.25rem rgba(0, 0, 0, 0.1);
+
+    &__body {
+        @apply md:p-10 p-4 break-words;
+    }
+
+    &__image {
+        @apply inline-block md:w-[17rem] md:h-auto md:min-h-[17rem] md:mr-10 md:mb-10 float-left w-32 h-auto mr-4 mb-4;
+    }
+
+    &__actions {
+        @apply  w-full md:min-h-[4.375rem] h-auto flex items-center justify-around p-[.625rem];
+        background-color: rgb(255 249 162);
+    }
+
+    &__btn-unlike, &__btn-comment {
+        @apply bg-transparent border-none cursor-pointer;
+    }
+
+    &__btn-unlike > img {
+        @apply md:w-[3.125rem] md:h-[3.125rem] w-6 h-6;
+    }
+
+    &__btn-comment > img {
+        @apply md:w-10 md:h-10 w-5 h-5;
+    }
+}

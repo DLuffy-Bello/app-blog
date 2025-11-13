@@ -1,0 +1,19 @@
+.comment-item {
+    @apply flex bg-transparent rounded-lg border-2 border-white w-full min-h-[6.875rem] h-auto md:mt-10 mt-5 first:mt-0 p-[.5625rem] gap-[.5625rem];
+
+    & img {
+        @apply md:w-[3.9375rem] md:h-[3.9375rem] w-9 h-9 border border-white rounded-full;
+    }
+
+    &__text {
+        @apply w-full h-full flex flex-col gap-[.1875rem] text-black;
+
+        & label {
+            @apply md:text-base text-xs;
+        }
+
+        & p {
+            @apply md:text-xl text-lg text-left h-fit overflow-y-auto break-words;
+        }
+    }
+}
