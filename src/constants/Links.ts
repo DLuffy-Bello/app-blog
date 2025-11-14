@@ -1,9 +1,10 @@
 import { IItems } from "@/interfaces/Navbar";
+import Home from '@assets/icons/home.svg';
 import { PATHS } from "./Routes";
 
 export const LINKS:IItems[] = [
     {
-        icon: '/src/assets/icons/home.svg',
+        icon: Home,
         path: PATHS.HOME
     }
 ];

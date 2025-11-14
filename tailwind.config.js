@@ -6,6 +6,9 @@ export default {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        'bebaskai': ['bebaskai', 'sans-serif']
+      },
       colors: {
         'primary-violet': '#C9A0F2',
         yellow: {

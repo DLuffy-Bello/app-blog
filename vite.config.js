@@ -26,11 +26,6 @@ export default defineConfig({
             scss: {
                 api: 'modern-compiler',
                 silenceDeprecations: ['legacy-js-api'],
-                additionalData: `
-          @tailwind base;
-          @tailwind components;
-          @tailwind utilities;
-        `
             }
         }
     }

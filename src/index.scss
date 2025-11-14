@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  @font-face {
+    font-family: 'bebaskai';
+    src: url('/src/assets/fonts/BebasKai.ttf') format('woff2');
+    font-weight: 400;
+  }
+}

@@ -16,6 +16,7 @@ const Home: React.FC = () => {
                 ))}
             </ModalComment>}
             <section className='home'>
+                <h1 className='font-bebaskai text-center text-5xl'>IA Conciente</h1>
                 {allPosts.map((item, index) => (
                     <CardPost key={index} imgSrc='https://www.w3schools.com/css/pineapple.jpg' post={item} {...cardProps}>
                         {parse(item.body)}
